@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Avonix Social — Enterprise SEO and social publishing automation — from your sitemap to scheduled, keyword-aware posts." width="100%">
+  <img src=".github/assets/banner.jpg" alt="Avonix Social — Enterprise SEO and social publishing automation — from your sitemap to scheduled, keyword-aware posts." width="100%">
 </p>
 
 <h1 align="center">Avonix Social</h1>
