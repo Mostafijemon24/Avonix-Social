@@ -1,6 +1,31 @@
-# Avonix Social
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Avonix Social — Enterprise SEO and social publishing automation — from your sitemap to scheduled, keyword-aware posts." width="100%">
+</p>
 
-**Enterprise SEO & Social Publishing Automation Platform**
+<h1 align="center">Avonix Social</h1>
+
+<p align="center">
+  <b>Enterprise SEO and social publishing automation — from your sitemap to scheduled, keyword-aware posts.</b>
+</p>
+
+<p align="center">
+  <a href="https://social.avonixai.com"><img src="https://img.shields.io/badge/live-social.avonixai.com-0EA5E9?logo=googlechrome&logoColor=white" alt="Live at social.avonixai.com"></a>
+  <img src="https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs" alt="Next.js 14">
+  <img src="https://img.shields.io/badge/backend-Node.js%20%2B%20Prisma-339933?logo=nodedotjs&logoColor=white" alt="Node.js backend">
+  <img src="https://img.shields.io/badge/AI%20engine-Python-3776AB?logo=python&logoColor=white" alt="Python AI engine">
+  <img src="https://img.shields.io/badge/AI-OpenRouter-6366F1" alt="OpenRouter">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-red" alt="Proprietary licence"></a>
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#production-deployment-vps">Deployment</a> ·
+  <a href="#api-overview">API</a>
+</p>
+
+---
 
 Avonix Social scans XML sitemaps, extracts homepage focus keywords, generates unique zero-emoji social content with keyword-overlay graphics, and automates Google Business Profile post and review management — with a credit-based billing engine, mandatory account verification, and a secure Super Admin control panel.
 
@@ -387,10 +412,27 @@ avonix-social/
 
 ## License
 
-Copyright © 2026 Avonix Social. All rights reserved.
+Copyright © 2026 Avonix Social (Md Mostafijur Rahman). All rights reserved. See [LICENSE](LICENSE).
 
 ---
 
 ## Support
 
 For enterprise onboarding, API access, or custom deployment assistance, use the contact form at `/contact` or email **support@avonixsocial.com**.
+
+---
+
+<div align="center">
+
+### Author
+
+**Md Mostafijur Rahman (Mostafij Emon)**<br>
+Lead Website Designer &amp; full-stack developer · Dhaka, Bangladesh
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mostafijemon.com-0D152C?style=flat-square)](https://mostafijemon.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mostafijemon24-181717?style=flat-square&logo=github)](https://github.com/Mostafijemon24)
+[![Email](https://img.shields.io/badge/Email-hello%40mostafijemon.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@mostafijemon.com)
+
+If this project is useful to you, please give it a ⭐. It helps other people find it.
+
+</div>
